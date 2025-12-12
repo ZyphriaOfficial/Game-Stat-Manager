@@ -1,0 +1,18 @@
+# Python specific ignores
+*.pyc
+__pycache__/
+.Python/
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller ignores
+build/
+dist/
+*.spec
+
+# Application specific ignores
+app_settings.json  # Contains API keys, usually shouldn't be committed
+stat_tracker_favorites.db # Database file, usually shouldn't be committed
+*.log
